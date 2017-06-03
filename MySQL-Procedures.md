@@ -1,6 +1,6 @@
 The structure for SQL Procedures and Functions is set to ensure certain information is passed back to the data modules. In principle, all processing should be done in Stored Procedures, and all called from data modules (Java/PhP) done through Stored Procedures with limited access to views and tables.
 
-`CREATE DEFINER=root@% PROCEDURE taurus.post_scenario_version
+    CREATE DEFINER=root@% PROCEDURE taurus.post_scenario_version
     (
         IN  in_access_token             CHAR(40),  /* all procedures should have the access token as their first input */
         IN  in_project_id               INT(11),   /* For procedures requiring project access, as applicable, */
@@ -14,12 +14,12 @@ The structure for SQL Procedures and Functions is set to ensure certain informat
         OUT out_status_code             INT(3),    /* For passing back information about failure */
         OUT out_status_message          CHAR(50)   
     )
-thisSP:BEGIN 
+    thisSP:BEGIN 
 
- /* All the code here
+     /* All the code here
 
- LEAVE thisSP /* to stop when there is an error */
+     LEAVE thisSP /* to stop when there is an error */
 
-END`
+    END`
 
 [[Error Codes]]
