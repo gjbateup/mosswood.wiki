@@ -13,11 +13,16 @@
 * 201 - Project doesn't exist
 * 202 - Scenario doesn't exist
 * 203 - Version doesn't exist
+* 204 - Tree Node doesnt exist
+* 205 - Parent Tree Node cannot be set to Node ID
+* 206 - Parameter cannot be null
+* 210 = Action not defined
 
-### 210 = 'Action not defined'
+### 300 - 399 - Failed
+* 301 - Update failed
 
-* 200 - 399 - Failed
-* 201 - Update failed
+### 400 - 499 SQL Errors
+* 401 - SQL Error
 
 
 
